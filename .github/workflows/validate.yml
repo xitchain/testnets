@@ -82,7 +82,7 @@ jobs:
           active = [name for name, status in records if status == "active"]
           assert active == ["xitcoin-testnet-v2-1"], active
           assert dict(records)["xitcoin-testnet-1"] == "retired"
-          assert dict(records)["xitcoin-testnet-pq-1"] == "planned"
+          assert dict(records)["xitcoin-testnet-pq-1"] == "running"
           print("[OK] canonical active record:", active[0])
           PY
 
