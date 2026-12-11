@@ -1,0 +1,60 @@
+{
+  "name": "Xitchain PQ Testnet",
+  "status": "planned",
+  "cosmos_chain_id": "xitcoin-testnet-pq-1",
+  "evm_chain_id": 101090,
+  "evm_chain_id_hex": "0x18ae2",
+  "native_currency": {
+    "name": "Xitcoin",
+    "symbol": "XTC",
+    "decimals": 18,
+    "base_denom": "axtc"
+  },
+  "consensus_key_types": ["ml_dsa_65"],
+  "administrative_authority": {
+    "address": "xtc14eyqufw6lmaz9zc36zmr76srz9j8kram6j8f03",
+    "type": "multisig",
+    "threshold": 2,
+    "members": 3
+  },
+  "rpc": [],
+  "api": [],
+  "evm_rpc": [],
+  "explorers": [],
+  "faucets": [],
+  "genesis": {
+    "file": "genesis.json",
+    "status": "pending_ceremony",
+    "sha256": null,
+    "genesis_time": null
+  },
+  "validator_policy": {
+    "initial_validators": 4,
+    "max_validators": 258,
+    "max_approved_validators": 258,
+    "minimum_self_delegation_axtc": "5000000000000000000000000",
+    "minimum_self_delegation_xtc": "5000000",
+    "genesis_self_delegation_xtc": "5000000",
+    "genesis_min_self_delegation_xtc": "4900000"
+  },
+  "slashing": {
+    "signed_blocks_window": 10000,
+    "min_signed_per_window": "0.05",
+    "slash_fraction_downtime": "0.0001",
+    "downtime_jail_duration": "600s",
+    "slash_fraction_double_sign": "0.05"
+  },
+  "bridge": {
+    "route_configured": true,
+    "enabled": false,
+    "paused": true,
+    "source_chain_id": "338",
+    "note": "The route is in the genesis, disabled and paused. The bridge opens later, as a separate step, with a Cronos Testnet vault deployed for this route."
+  },
+  "notes": [
+    "Public test network whose validators sign with ML-DSA-65 consensus keys from genesis; it rehearses the mainnet launch and runs alongside xitcoin-testnet-v2-1, which stays the active public testnet.",
+    "The genesis is checked with scripts/verify-xitcoin-mainnet-genesis.py --network testnet-pq of the pos-chain repository and published here after the genesis ceremony, with its SHA-256.",
+    "Public endpoints are published at launch.",
+    "Testnet assets have no monetary value."
+  ]
+}
