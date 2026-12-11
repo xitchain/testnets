@@ -25,6 +25,10 @@ jobs:
           set -euo pipefail
 
           for directory in xitcoin-testnet-*; do
+            # A planned network has no genesis until its ceremony.
+            if [ "$(jq -r .status "$directory/chain.json")" = planned ]; then
+              continue
+            fi
             (
               cd "$directory"
               sha256sum -c genesis.sha256
@@ -40,6 +44,21 @@ jobs:
           for directory in sorted(Path(".").glob("xitcoin-testnet-*")):
               with (directory / "chain.json").open(encoding="utf-8") as handle:
                   manifest = json.load(handle)
+              assert manifest["cosmos_chain_id"] == directory.name
+              if manifest["status"] == "planned":
+                  # No genesis before the ceremony: nothing may pretend to be one.
+                  assert not (directory / "genesis.json").exists()
+                  assert not (directory / "genesis.sha256").exists()
+                  assert manifest["genesis"]["sha256"] is None
+                  assert manifest["evm_chain_id"] not in (101088, 101089)
+                  assert manifest["native_currency"] == {
+                      "name": "Xitcoin",
+                      "symbol": "XTC",
+                      "decimals": 18,
+                      "base_denom": "axtc",
+                  }
+                  records.append((directory.name, manifest["status"]))
+                  continue
               with (directory / "genesis.json").open(encoding="utf-8") as handle:
                   genesis = json.load(handle)
 
@@ -63,6 +82,7 @@ jobs:
           active = [name for name, status in records if status == "active"]
           assert active == ["xitcoin-testnet-v2-1"], active
           assert dict(records)["xitcoin-testnet-1"] == "retired"
+          assert dict(records)["xitcoin-testnet-pq-1"] == "planned"
           print("[OK] canonical active record:", active[0])
           PY
 
