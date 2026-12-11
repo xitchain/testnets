@@ -22,7 +22,7 @@ Canonical genesis and public configuration files for the Xitchain test networks.
 
 The active network files are stored in [`xitcoin-testnet-v2-1`](./xitcoin-testnet-v2-1).
 
-## Planned network: Xitchain PQ Testnet
+## Rehearsal network: Xitchain PQ Testnet
 
 | Parameter | Value |
 | --- | --- |
@@ -30,9 +30,11 @@ The active network files are stored in [`xitcoin-testnet-v2-1`](./xitcoin-testne
 | EVM chain ID | `101090` (`0x18ae2`) |
 | Validator consensus keys | ML-DSA-65 only, from genesis |
 | Administrative authority | 2-of-3 multisig `xtc14eyqufw6lmaz9zc36zmr76srz9j8kram6j8f03` |
-| Genesis | Published here after the genesis ceremony |
+| Genesis | [`genesis.json`](./xitcoin-testnet-pq-1/genesis.json), SHA-256 `3b227971ce07f87c80bd1ef6ec08847ddaa9b47065ca4ffc24c467faf8ca9f2d`, started 2026-12-11 17:37 UTC |
+| Software | `xitchain/pos-chain` commit `611914b` |
+| Bridge | Route in the genesis, disabled and paused |
 
-A second public test network whose validators sign with post-quantum ML-DSA-65 keys from the first block. Its genesis follows the mainnet rules and its launch rehearses the mainnet launch. It runs alongside Xitchain Testnet, which stays the active public testnet. The record is in [`xitcoin-testnet-pq-1`](./xitcoin-testnet-pq-1); endpoints are published at launch.
+A second public test network whose validators sign with post-quantum ML-DSA-65 keys from the first block. Its genesis follows the mainnet rules and its launch rehearses the mainnet launch. It runs alongside Xitchain Testnet, which stays the active public testnet. The record is in [`xitcoin-testnet-pq-1`](./xitcoin-testnet-pq-1); public endpoints, explorers and a faucet are published in a later step.
 
 ## Public endpoints
 

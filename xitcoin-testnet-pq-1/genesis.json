@@ -1,0 +1,721 @@
+{
+  "app_name": "xitcoind",
+  "app_version": "0.1.0-testnet.9-1-g611914b",
+  "genesis_time": "2026-12-11T17:37:00Z",
+  "chain_id": "xitcoin-testnet-pq-1",
+  "initial_height": 1,
+  "app_hash": null,
+  "app_state": {
+    "07-tendermint": null,
+    "auth": {
+      "params": {
+        "max_memo_characters": "256",
+        "tx_sig_limit": "7",
+        "tx_size_cost_per_byte": "10",
+        "sig_verify_cost_ed25519": "590",
+        "sig_verify_cost_secp256k1": "1000",
+        "sig_verify_cost_mldsa65": "750"
+      },
+      "accounts": [
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "xtc16shtpp05zd6drnh3fe3jxqhktakdg5v2qrpl0m",
+          "pub_key": null,
+          "account_number": "0",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "xtc128ghcft2rxkvxt8tjvc2xce055rk580hldmtnl",
+          "pub_key": null,
+          "account_number": "1",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "xtc1h9dslafdz3zy8samj2h4ka25qgvttehgnlcv0u",
+          "pub_key": null,
+          "account_number": "2",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "xtc1p4j7afva05mnvkzge095uq53r28tw2r3je0nh5",
+          "pub_key": null,
+          "account_number": "3",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "xtc1l47r7qkgwx2xenupvpaw6rs6zfdfp4zkg4adzg",
+          "pub_key": null,
+          "account_number": "4",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "xtc1rqm02jhgesyywqw4ecgnl6jqu70d5k9x5rpzac",
+          "pub_key": null,
+          "account_number": "5",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.ModuleAccount",
+          "base_account": {
+            "address": "xtc1zma26vmakzfumy95xfz4se9nm5j5365xsgk7zy",
+            "pub_key": null,
+            "account_number": "7",
+            "sequence": "0"
+          },
+          "name": "validator_incentives",
+          "permissions": []
+        }
+      ]
+    },
+    "authz": {
+      "authorization": []
+    },
+    "bank": {
+      "params": {
+        "send_enabled": [],
+        "default_send_enabled": true
+      },
+      "balances": [
+        {
+          "address": "xtc1p4j7afva05mnvkzge095uq53r28tw2r3je0nh5",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "5250000000000000000000000"
+            }
+          ]
+        },
+        {
+          "address": "xtc1rqm02jhgesyywqw4ecgnl6jqu70d5k9x5rpzac",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "386000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "address": "xtc128ghcft2rxkvxt8tjvc2xce055rk580hldmtnl",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "5250000000000000000000000"
+            }
+          ]
+        },
+        {
+          "address": "xtc1h9dslafdz3zy8samj2h4ka25qgvttehgnlcv0u",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "5250000000000000000000000"
+            }
+          ]
+        },
+        {
+          "address": "xtc16shtpp05zd6drnh3fe3jxqhktakdg5v2qrpl0m",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "5250000000000000000000000"
+            }
+          ]
+        },
+        {
+          "address": "xtc1l47r7qkgwx2xenupvpaw6rs6zfdfp4zkg4adzg",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "50000000000000000000000000"
+            }
+          ]
+        },
+        {
+          "address": "xtc1zma26vmakzfumy95xfz4se9nm5j5365xsgk7zy",
+          "coins": [
+            {
+              "denom": "axtc",
+              "amount": "20000000000000000000000000"
+            }
+          ]
+        }
+      ],
+      "supply": [
+        {
+          "denom": "axtc",
+          "amount": "477000000000000000000000000"
+        }
+      ],
+      "denom_metadata": [
+        {
+          "description": "Xitcoin public testnet",
+          "denom_units": [
+            {
+              "denom": "axtc",
+              "exponent": 0,
+              "aliases": []
+            },
+            {
+              "denom": "xtc",
+              "exponent": 18,
+              "aliases": []
+            }
+          ],
+          "base": "axtc",
+          "display": "xtc",
+          "name": "Xitcoin",
+          "symbol": "XTC",
+          "uri": "",
+          "uri_hash": ""
+        }
+      ],
+      "send_enabled": []
+    },
+    "bridge": {
+      "route_config": {
+        "route_id": "0x1e886fc052308af260c6060c2064362760ece341f8ee0ca1f77d1b7f20dbc0e7",
+        "bridge_signers": [
+          "0x6d1a4d2b90b3ea69d36c0231fe9d482ffeb1574e",
+          "0x1a637ffcd288511005eacceb8cbbd180a8b23df2",
+          "0xc3eb94f8b7758dd132f61604a0827d034f69a569"
+        ],
+        "guardian": "0xcb1674f8edd69b823bfabd735217adddfc911499",
+        "max_transfer_amount": "1500000000000000000000000000",
+        "daily_limit": "1500000000000000000000000000",
+        "max_outstanding_amount": "5250000000000000000000000000",
+        "enabled": false,
+        "source_chain_id": "338"
+      },
+      "paused": true,
+      "outstanding_amount": "477000000000000000000000000",
+      "cronos_vault": "0x3C303F0dEe15E533B1f29CC51fc06d59Bd4EFd65",
+      "cronos_asset": "0x21c2B745302353DB64C7bbf5c67B13BdA5b1Da5c",
+      "fee_params": {
+        "fee_bps": 10,
+        "min_outbound_fee": "1000000000000000000",
+        "fee_collector": "xtc1um67ldcm9pr6gskhafas98d9x2kmjj6qhcy8wc"
+      }
+    },
+    "consensus": null,
+    "distribution": {
+      "params": {
+        "community_tax": "0.020000000000000000",
+        "base_proposer_reward": "0.000000000000000000",
+        "bonus_proposer_reward": "0.000000000000000000",
+        "withdraw_addr_enabled": true
+      },
+      "fee_pool": {
+        "community_pool": []
+      },
+      "delegator_withdraw_infos": [],
+      "previous_proposer": "",
+      "outstanding_rewards": [],
+      "validator_accumulated_commissions": [],
+      "validator_historical_rewards": [],
+      "validator_current_rewards": [],
+      "delegator_starting_infos": [],
+      "validator_slash_events": []
+    },
+    "erc20": {
+      "params": {
+        "enable_erc20": true,
+        "permissionless_registration": false
+      },
+      "token_pairs": [],
+      "allowances": [],
+      "native_precompiles": [],
+      "dynamic_precompiles": []
+    },
+    "evidence": {
+      "evidence": []
+    },
+    "evm": {
+      "accounts": [],
+      "params": {
+        "evm_denom": "axtc",
+        "extra_eips": [],
+        "evm_channels": [],
+        "access_control": {
+          "create": {
+            "access_type": "ACCESS_TYPE_PERMISSIONLESS",
+            "access_control_list": []
+          },
+          "call": {
+            "access_type": "ACCESS_TYPE_PERMISSIONLESS",
+            "access_control_list": []
+          }
+        },
+        "active_static_precompiles": [],
+        "history_serve_window": "8192",
+        "extended_denom_options": {
+          "extended_denom": "axtc"
+        }
+      },
+      "preinstalls": []
+    },
+    "feegrant": {
+      "allowances": []
+    },
+    "feemarket": {
+      "params": {
+        "no_base_fee": false,
+        "base_fee_change_denominator": 8,
+        "elasticity_multiplier": 2,
+        "enable_height": "0",
+        "base_fee": "1000000000.000000000000000000",
+        "min_gas_price": "0.000000000000000000",
+        "min_gas_multiplier": "0.500000000000000000"
+      },
+      "block_gas": "0"
+    },
+    "genutil": {
+      "gen_txs": [
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "Xitcoin Atlas",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.050000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "4900000000000000000000000",
+                "delegator_address": "",
+                "validator_address": "xtcvaloper16shtpp05zd6drnh3fe3jxqhktakdg5v2k88djp",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.mldsa65.PubKey",
+                  "key": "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"
+                },
+                "value": {
+                  "denom": "axtc",
+                  "amount": "5000000000000000000000000"
+                }
+              }
+            ],
+            "memo": "7f7fb5e3cb04f27cb3cd09cd6903569707ca0e9c@37.59.118.87:26656",
+            "timeout_height": "0",
+            "unordered": false,
+            "timeout_timestamp": null,
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
+                  "key": "AqthdhExiioPsq1j5bnTZzhi6MkJnJNUB+T0Km4D7K7J"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            },
+            "tip": null
+          },
+          "signatures": [
+            "oZYPtJKsoWz6FMzLMVIoTZogjRuxz8JmK72R5JtYu/oeS5fakdKOrrMl2yGlk1nGWUIgPMsrwNmo+DJYquVv+w=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "Xitcoin Borealis",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.050000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "4900000000000000000000000",
+                "delegator_address": "",
+                "validator_address": "xtcvaloper128ghcft2rxkvxt8tjvc2xce055rk580hffaew9",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.mldsa65.PubKey",
+                  "key": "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"
+                },
+                "value": {
+                  "denom": "axtc",
+                  "amount": "5000000000000000000000000"
+                }
+              }
+            ],
+            "memo": "c1acf1da47c2ae8d834ad800da8f78f116500af3@15.204.122.207:26656",
+            "timeout_height": "0",
+            "unordered": false,
+            "timeout_timestamp": null,
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
+                  "key": "A4EJ0VGARTL68QzMeWW952fTMTQItQ9CPKYDQabl/spr"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            },
+            "tip": null
+          },
+          "signatures": [
+            "d7oL6H3DvbNNj1R2KzPNiaum+OkXsuPyVbgsVH66/UA4Br1/MnTqTV6LcieDoYtrFLYzQQxK7sI7RKf8bKL9eg=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "Xitcoin Meridian",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.050000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "4900000000000000000000000",
+                "delegator_address": "",
+                "validator_address": "xtcvaloper1h9dslafdz3zy8samj2h4ka25qgvttehg9m77jx",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.mldsa65.PubKey",
+                  "key": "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"
+                },
+                "value": {
+                  "denom": "axtc",
+                  "amount": "5000000000000000000000000"
+                }
+              }
+            ],
+            "memo": "fb834036fc0fe36214a9c6e3eb69e611a462d40d@148.113.197.150:26656",
+            "timeout_height": "0",
+            "unordered": false,
+            "timeout_timestamp": null,
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
+                  "key": "A0fBMj/tAnzmTAr6TtL1eLtXNVAVh4mvj8let83sqRem"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            },
+            "tip": null
+          },
+          "signatures": [
+            "Ue1nTNVumOB0BqMCLrvjRYeWXTd6FW1Waf221A6gO3pf4+Xs1cVjY+10wTKD82evTz4bqdCBmufjDHIlmVsnBA=="
+          ]
+        },
+        {
+          "body": {
+            "messages": [
+              {
+                "@type": "/cosmos.staking.v1beta1.MsgCreateValidator",
+                "description": {
+                  "moniker": "Xitcoin Zenith",
+                  "identity": "",
+                  "website": "",
+                  "security_contact": "",
+                  "details": ""
+                },
+                "commission": {
+                  "rate": "0.050000000000000000",
+                  "max_rate": "0.200000000000000000",
+                  "max_change_rate": "0.010000000000000000"
+                },
+                "min_self_delegation": "4900000000000000000000000",
+                "delegator_address": "",
+                "validator_address": "xtcvaloper1p4j7afva05mnvkzge095uq53r28tw2r3yafp2w",
+                "pubkey": {
+                  "@type": "/cosmos.crypto.mldsa65.PubKey",
+                  "key": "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"
+                },
+                "value": {
+                  "denom": "axtc",
+                  "amount": "5000000000000000000000000"
+                }
+              }
+            ],
+            "memo": "b8fcfc34aa439405aa3a6600243b49e84e4e7362@51.81.82.98:26656",
+            "timeout_height": "0",
+            "unordered": false,
+            "timeout_timestamp": null,
+            "extension_options": [],
+            "non_critical_extension_options": []
+          },
+          "auth_info": {
+            "signer_infos": [
+              {
+                "public_key": {
+                  "@type": "/cosmos.evm.crypto.v1.ethsecp256k1.PubKey",
+                  "key": "AuDMsGCBLzbYabehrnSCwjrGg1nhZP0Zc6Z2StJylGla"
+                },
+                "mode_info": {
+                  "single": {
+                    "mode": "SIGN_MODE_DIRECT"
+                  }
+                },
+                "sequence": "0"
+              }
+            ],
+            "fee": {
+              "amount": [],
+              "gas_limit": "200000",
+              "payer": "",
+              "granter": ""
+            },
+            "tip": null
+          },
+          "signatures": [
+            "v2ugDz8ml/1nGVqvPZW5o4GX2nY1evHNU8ZWVgdk37stR9GZjkxJoV1OSIrYH5PvApWDPh9ksdUNrrH/Q5/77g=="
+          ]
+        }
+      ]
+    },
+    "gov": {
+      "starting_proposal_id": "1",
+      "deposits": [],
+      "votes": [],
+      "proposals": [],
+      "deposit_params": null,
+      "voting_params": null,
+      "tally_params": null,
+      "params": {
+        "min_deposit": [
+          {
+            "denom": "axtc",
+            "amount": "10000000"
+          }
+        ],
+        "max_deposit_period": "172800s",
+        "voting_period": "172800s",
+        "quorum": "0.334000000000000000",
+        "threshold": "0.500000000000000000",
+        "veto_threshold": "0.334000000000000000",
+        "min_initial_deposit_ratio": "0.000000000000000000",
+        "proposal_cancel_ratio": "0.500000000000000000",
+        "proposal_cancel_dest": "",
+        "expedited_voting_period": "86400s",
+        "expedited_threshold": "0.667000000000000000",
+        "expedited_min_deposit": [
+          {
+            "denom": "axtc",
+            "amount": "50000000"
+          }
+        ],
+        "burn_vote_quorum": false,
+        "burn_proposal_deposit_prevote": false,
+        "burn_vote_veto": true,
+        "min_deposit_ratio": "0.010000000000000000"
+      },
+      "constitution": ""
+    },
+    "ibc": {
+      "client_genesis": {
+        "clients": [],
+        "clients_consensus": [],
+        "clients_metadata": [],
+        "params": {
+          "allowed_clients": []
+        },
+        "create_localhost": false,
+        "next_client_sequence": "0"
+      },
+      "connection_genesis": {
+        "connections": [],
+        "client_connection_paths": [],
+        "next_connection_sequence": "0",
+        "params": {
+          "max_expected_time_per_block": "30000000000"
+        }
+      },
+      "channel_genesis": {
+        "channels": [],
+        "acknowledgements": [],
+        "commitments": [],
+        "receipts": [],
+        "send_sequences": [],
+        "recv_sequences": [],
+        "ack_sequences": [],
+        "next_channel_sequence": "0"
+      },
+      "client_v2_genesis": {
+        "counterparty_infos": []
+      },
+      "channel_v2_genesis": {
+        "acknowledgements": [],
+        "commitments": [],
+        "receipts": [],
+        "async_packets": [],
+        "send_sequences": []
+      }
+    },
+    "mint": {
+      "minter": {
+        "inflation": "0.000000000000000000",
+        "annual_provisions": "0.000000000000000000"
+      },
+      "params": {
+        "mint_denom": "axtc",
+        "inflation_rate_change": "0.000000000000000000",
+        "inflation_max": "0.000000000000000000",
+        "inflation_min": "0.000000000000000000",
+        "goal_bonded": "0.670000000000000000",
+        "blocks_per_year": "6311520",
+        "max_supply": "5250000000000000000000000000"
+      }
+    },
+    "slashing": {
+      "params": {
+        "signed_blocks_window": "10000",
+        "min_signed_per_window": "0.050000000000000000",
+        "downtime_jail_duration": "600s",
+        "slash_fraction_double_sign": "0.050000000000000000",
+        "slash_fraction_downtime": "0.000100000000000000"
+      },
+      "signing_infos": [],
+      "missed_blocks": []
+    },
+    "staking": {
+      "params": {
+        "unbonding_time": "1814400s",
+        "max_validators": 258,
+        "max_entries": 7,
+        "historical_entries": 10000,
+        "bond_denom": "axtc",
+        "min_commission_rate": "0.000000000000000000",
+        "key_rotation_fee": {
+          "denom": "axtc",
+          "amount": "100000000000000000000"
+        }
+      },
+      "last_total_power": "0",
+      "last_validator_powers": [],
+      "validators": [],
+      "delegations": [],
+      "unbonding_delegations": [],
+      "redelegations": [],
+      "exported": false,
+      "consensus_key_rotation_history": [],
+      "pending_consensus_key_rotations": []
+    },
+    "transfer": {
+      "port_id": "transfer",
+      "denoms": [],
+      "params": {
+        "send_enabled": false,
+        "receive_enabled": false
+      },
+      "total_escrowed": []
+    },
+    "upgrade": {},
+    "validator_admission": {
+      "authority": "xtc14eyqufw6lmaz9zc36zmr76srz9j8kram6j8f03",
+      "approved_validators": [
+        "xtcvaloper128ghcft2rxkvxt8tjvc2xce055rk580hffaew9",
+        "xtcvaloper16shtpp05zd6drnh3fe3jxqhktakdg5v2k88djp",
+        "xtcvaloper1h9dslafdz3zy8samj2h4ka25qgvttehg9m77jx",
+        "xtcvaloper1p4j7afva05mnvkzge095uq53r28tw2r3yafp2w"
+      ],
+      "max_approved_validators": 258,
+      "minimum_self_delegation": "5000000000000000000000000axtc"
+    },
+    "validator_incentives": {
+      "authority": "xtc14eyqufw6lmaz9zc36zmr76srz9j8kram6j8f03",
+      "params": {
+        "treasury_release_rate_basis_points": 1000,
+        "blocks_per_year": 6311520,
+        "calculation_period_blocks": 17280
+      }
+    },
+    "vesting": {}
+  },
+  "consensus": {
+    "params": {
+      "block": {
+        "max_bytes": "22020096",
+        "max_gas": "-1"
+      },
+      "evidence": {
+        "max_age_num_blocks": "100000",
+        "max_age_duration": "172800000000000",
+        "max_bytes": "1048576"
+      },
+      "validator": {
+        "pub_key_types": [
+          "ml_dsa_65"
+        ]
+      },
+      "version": {
+        "app": "0"
+      },
+      "abci": {
+        "vote_extensions_enable_height": "0"
+      },
+      "authority": {
+        "authority": ""
+      }
+    }
+  }
+}
