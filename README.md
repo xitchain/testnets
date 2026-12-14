@@ -75,6 +75,8 @@ Their files are retained only for historical verification. They are not active a
 
 The pool is funded from the Xitchain reserve of Kcalb Ltd (Cronos wallet `0x8515a588723f0b69492eb694d8e9A34CCFd275b1`). At mainnet it crosses the bridge one for one, locked on Cronos, so the total supply stays 5,250,000,000 XTC.
 
+No seat opens and no XTC is delegated where applicable international sanctions forbid it.
+
 Recompute or check the files with:
 
 ```bash
