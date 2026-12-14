@@ -1,6 +1,6 @@
 {
-  "name": "Xitchain Testnet",
-  "status": "active",
+  "name": "Xitchain Testnet V2",
+  "status": "retired",
   "cosmos_chain_id": "xitcoin-testnet-v2-1",
   "evm_chain_id": 101089,
   "evm_chain_id_hex": "0x18ae1",
@@ -10,29 +10,11 @@
     "decimals": 18,
     "base_denom": "axtc"
   },
-  "rpc": [
-    "https://rpc-testnet.xitchain.com"
-  ],
-  "api": [
-    "https://api-testnet.xitchain.com"
-  ],
-  "evm_rpc": [
-    "https://evm-rpc-testnet.xitchain.com"
-  ],
-  "explorers": [
-    "https://explorer-testnet.xitchain.com",
-    "https://evm-explorer-testnet.xitchain.com"
-  ],
-  "faucets": [
-    {
-      "url": "https://faucet-testnet.xitchain.com",
-      "address": "xtc1c2xvgnshda5mmtvg9us88kq92965v4x20ac4hf",
-      "amount_xtc": "10",
-      "address_window_hours": 24,
-      "ip_window_hours": 24,
-      "ip_limit": 3
-    }
-  ],
+  "rpc": [],
+  "api": [],
+  "evm_rpc": [],
+  "explorers": [],
+  "faucets": [],
   "genesis": {
     "file": "genesis.json",
     "sha256": "5db34acf6496b2c76a6f516e0eb605caef6762552584ddbed7c8703239f33d72",
@@ -73,13 +55,12 @@
       "daily": "500",
       "max_outstanding": "1000000"
     },
-    "note": "The route was initialised after genesis by MsgInitializeRouteConfig, disabled and paused. Resuming it, changing its limits or rotating its signers needs 2 of the 3 bridge signers; the guardian can only pause. No resume, configuration update, attestation or outbound transfer has been recorded since initialisation."
+    "note": "The network and this route are retired since 12 Dec 2026. Values recorded at initialisation; the limits were raised before retirement."
   },
   "notes": [
-    "The public network name is Xitchain Testnet.",
-    "This V2 manifest is the only active public testnet record.",
+    "Retired on 12 Dec 2026 and replaced by xitcoin-testnet-pq-1. Kept for historical verification only.",
     "The four initial validators are Atlas, Borealis, Meridian and Zenith.",
-    "Testnet assets have no monetary value.",
-    "The faucet spends a finite allocation and does not mint XTC automatically."
-  ]
+    "Testnet assets have no monetary value."
+  ],
+  "retired_at": "2026-12-12"
 }
