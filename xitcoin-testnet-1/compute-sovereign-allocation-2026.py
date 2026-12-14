@@ -10,13 +10,13 @@ column of the CSV, so anyone can re-run it:
                                                             # also check every population against the UN file
 
 Model (planned for mainnet, not implemented on chain):
-- seat pool 386,000,000 XTC, the sovereign reserve of the testnet genesis;
-- equal share: 1,500,000 XTC for each of the 193 UN Member States (289,500,000 XTC);
-- population pool: 96,500,000 XTC shared in proportion to the square root of each Member State's population;
+- seat pool 308,800,000 XTC, funded from the Xitchain reserve of Kcalb Ltd on Cronos;
+- equal share: 1,200,000 XTC for each of the 193 UN Member States (231,600,000 XTC);
+- population pool: 77,200,000 XTC shared in proportion to the square root of each Member State's population;
 - population: UN World Population Prospects 2024, medium variant, 1 July 2026, the figure published for each
   Member State as it is (no territory is added to or removed from any Member State);
 - whole XTC, the units left by rounding go to the largest remainders, ties broken by ISO3 code; the total is
-  exactly 386,000,000 XTC.
+  exactly 308,800,000 XTC.
 """
 import csv
 import gzip
@@ -31,8 +31,8 @@ getcontext().prec = 60
 HERE = Path(__file__).resolve().parent
 CSV_PATH = HERE / "sovereign-allocation-index-2026.csv"
 JSON_PATH = HERE / "sovereign-allocation-index-2026.json"
-POOL = 386_000_000
-EQUAL = 1_500_000
+POOL = 308_800_000
+EQUAL = 1_200_000
 STATES = 193
 ATOMIC = 10**18
 FIELDS = ["position", "name", "m49", "iso2", "iso3", "population_2026", "equal_xtc", "population_share_xtc",
@@ -100,7 +100,7 @@ def build(states):
         "rounding": "whole XTC, largest remainder, ties by ISO3 code",
         "rounding_units_assigned": left,
         "funding": ("Funded from the Xitchain reserve of Kcalb Ltd (Cronos wallet "
-                    "0x4993F2012D72C3cFb67eBde946481b9dbFB3F254). At mainnet the pool crosses the bridge one for one, "
+                    "0x8515a588723f0b69492eb694d8e9A34CCFd275b1). At mainnet the pool crosses the bridge one for one, "
                     "locked on Cronos, so the total supply stays 5,250,000,000 XTC."),
         "self_stake_per_state_xtc": "5000000",
         "vesting": "20% a year over 5 years while the validator stays active and in good standing",

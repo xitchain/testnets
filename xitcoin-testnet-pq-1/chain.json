@@ -1,6 +1,6 @@
 {
-  "name": "Xitchain PQ Testnet",
-  "status": "running",
+  "name": "Xitchain Testnet",
+  "status": "active",
   "cosmos_chain_id": "xitcoin-testnet-pq-1",
   "evm_chain_id": 101090,
   "evm_chain_id_hex": "0x18ae2",
@@ -19,11 +19,29 @@
     "threshold": 2,
     "members": 3
   },
-  "rpc": [],
-  "api": [],
-  "evm_rpc": [],
-  "explorers": [],
-  "faucets": [],
+  "rpc": [
+    "https://rpc-testnet.xitchain.com"
+  ],
+  "api": [
+    "https://api-testnet.xitchain.com"
+  ],
+  "evm_rpc": [
+    "https://evm-rpc-testnet.xitchain.com"
+  ],
+  "explorers": [
+    "https://explorer-testnet.xitchain.com",
+    "https://evm-explorer-testnet.xitchain.com"
+  ],
+  "faucets": [
+    {
+      "url": "https://faucet-testnet.xitchain.com",
+      "address": "xtc1l47r7qkgwx2xenupvpaw6rs6zfdfp4zkg4adzg",
+      "amount_xtc": "10",
+      "address_window_hours": 24,
+      "ip_window_hours": 24,
+      "ip_limit": 3
+    }
+  ],
   "genesis": {
     "file": "genesis.json",
     "status": "published",
@@ -50,10 +68,10 @@
   },
   "bridge": {
     "route_configured": true,
-    "enabled": false,
-    "paused": true,
+    "enabled": true,
+    "paused": false,
     "source_chain_id": "338",
-    "note": "The route is in the genesis, disabled and paused. The Cronos Testnet vault address is fixed in advance: it is the CREATE address of the deployer at nonce 0, so the vault must be the deployer first transaction. The bridge opens later, as a separate step.",
+    "note": "The route was in the genesis, disabled and paused, and was opened for tests on 12 Dec 2026 by 2 of the 3 bridge signers. It connects Cronos Testnet only and carries test tokens with no monetary value.",
     "route_id": "0x1e886fc052308af260c6060c2064362760ece341f8ee0ca1f77d1b7f20dbc0e7",
     "route_label": "XTC:CRONOS-TESTNET:338:XITCOIN-TESTNET-PQ-1",
     "cronos_vault": "0x3C303F0dEe15E533B1f29CC51fc06d59Bd4EFd65",
@@ -65,9 +83,9 @@
     "fee_collector": "xtc1um67ldcm9pr6gskhafas98d9x2kmjj6qhcy8wc"
   },
   "notes": [
-    "Public test network whose validators sign with ML-DSA-65 consensus keys from genesis; it rehearses the mainnet launch and runs alongside xitcoin-testnet-v2-1, which stays the active public testnet.",
+    "The public network name is Xitchain Testnet.",
+    "This is the only active public testnet. Its validators sign with ML-DSA-65 consensus keys from genesis; it rehearses the mainnet launch.",
     "The genesis passed scripts/verify-xitcoin-mainnet-genesis.py --network testnet-pq of the pos-chain repository (commit 611914b).",
-    "Public endpoints are published at launch.",
     "Testnet assets have no monetary value."
   ],
   "software": {
