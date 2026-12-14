@@ -64,16 +64,16 @@ Their files are retained only for historical verification. They are not active a
 
 | Parameter | Value |
 | --- | --- |
-| Seat pool | `386,000,000 XTC` (the sovereign reserve of the testnet genesis) |
-| Equal share | `1,500,000 XTC` for each of the 193 UN Member States (`289,500,000 XTC`) |
-| Population pool | `96,500,000 XTC`, in proportion to the square root of each Member State's population |
+| Seat pool | `308,800,000 XTC` |
+| Equal share | `1,200,000 XTC` for each of the 193 UN Member States (`231,600,000 XTC`) |
+| Population pool | `77,200,000 XTC`, in proportion to the square root of each Member State's population |
 | Population | UN World Population Prospects 2024, medium variant, 1 July 2026, the figure published for each Member State, used as it is |
-| Rounding | Whole XTC, largest remainder, ties by ISO3 code; the total is exactly `386,000,000 XTC` |
-| Smallest | Tuvalu: population 9,362, `1,511,216 XTC` |
-| Median | Hungary: population 9,585,818, `1,858,884 XTC` |
-| Largest | India: population 1,476,625,576, `5,954,251 XTC` |
+| Rounding | Whole XTC, largest remainder, ties by ISO3 code; the total is exactly `308,800,000 XTC` |
+| Smallest | Tuvalu: population 9,362, `1,208,972 XTC` |
+| Median | Hungary: population 9,585,818, `1,487,107 XTC` |
+| Largest | India: population 1,476,625,576, `4,763,401 XTC` |
 
-The pool is funded from the Xitchain reserve of Kcalb Ltd (Cronos wallet `0x4993F2012D72C3cFb67eBde946481b9dbFB3F254`). At mainnet it crosses the bridge one for one, locked on Cronos, so the total supply stays 5,250,000,000 XTC.
+The pool is funded from the Xitchain reserve of Kcalb Ltd (Cronos wallet `0x8515a588723f0b69492eb694d8e9A34CCFd275b1`). At mainnet it crosses the bridge one for one, locked on Cronos, so the total supply stays 5,250,000,000 XTC.
 
 Recompute or check the files with:
 
