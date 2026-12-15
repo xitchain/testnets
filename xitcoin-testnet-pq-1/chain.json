@@ -90,8 +90,8 @@
   ],
   "software": {
     "repository": "https://github.com/xitchain/pos-chain",
-    "commit": "611914b87a2b179073bd930671b7ac98ae6d2f73",
-    "version": "0.1.0-testnet.9-1-g611914b",
-    "linux_amd64_sha256": "0eab6b027b8a39d3b1881d62cef00b63a983f99b4c1d1b3303ed2b9020cf5f16"
+    "commit": "d6477c2f7ca111c54aeef814f647dfb9b2511a59",
+    "version": "0.1.0-testnet.9-6-gd6477c2",
+    "linux_amd64_sha256": "72f2545bb638ce15385a031f62e716b83162353ed5f04eeb0915e960c3293e02"
   }
 }
