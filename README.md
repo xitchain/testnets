@@ -20,7 +20,7 @@ Canonical genesis and public configuration files for the Xitchain test networks.
 | Validator capacity | `258` |
 | Minimum self-delegation | `5,000,000 XTC` |
 | Administrative authority | 2-of-3 multisig `xtc14eyqufw6lmaz9zc36zmr76srz9j8kram6j8f03` |
-| Software | `xitchain/pos-chain` commit `611914b` |
+| Software | `xitchain/pos-chain` commit `d6477c2`, on every validator since 2026-12-15 |
 | Public faucet | `10 XTC` per successful request |
 
 The validators sign blocks with ML-DSA, the post-quantum signature standard (NIST FIPS 204). Ordinary EVM wallets keep classic keys. The genesis follows the mainnet rules and the network rehearses the mainnet launch. The network files are stored in [`xitcoin-testnet-pq-1`](./xitcoin-testnet-pq-1).
