@@ -65,6 +65,7 @@ Their files are retained only for historical verification. They are not active a
 | Parameter | Value |
 | --- | --- |
 | Seat pool | `308,800,000 XTC` |
+| Seats | 189 planned, 4 on hold (`seat_status` in the CSV) |
 | Equal share | `1,200,000 XTC` for each of the 193 UN Member States (`231,600,000 XTC`) |
 | Population pool | `77,200,000 XTC`, in proportion to the square root of each Member State's population |
 | Population | UN World Population Prospects 2024, medium variant, 1 July 2026, the figure published for each Member State, used as it is |
@@ -75,7 +76,7 @@ Their files are retained only for historical verification. They are not active a
 
 The pool is funded from the Xitchain reserve of Kcalb Ltd (Cronos wallet `0x8515a588723f0b69492eb694d8e9A34CCFd275b1`). At mainnet it crosses the bridge one for one, locked on Cronos, so the total supply stays 5,250,000,000 XTC.
 
-No seat opens and no XTC is delegated where applicable international sanctions forbid it.
+No seat opens and no XTC is delegated where applicable international sanctions forbid it. A seat is on hold while the government of the State is under international financial sanctions: it cannot be claimed, no XTC is set aside for that State, and its share stays in the Xitchain reserve. Every State is checked again before its seat opens.
 
 Recompute or check the files with:
 

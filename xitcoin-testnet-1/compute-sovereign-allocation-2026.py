@@ -16,7 +16,9 @@ Model (planned for mainnet, not implemented on chain):
 - population: UN World Population Prospects 2024, medium variant, 1 July 2026, the figure published for each
   Member State as it is (no territory is added to or removed from any Member State);
 - whole XTC, the units left by rounding go to the largest remainders, ties broken by ISO3 code; the total is
-  exactly 308,800,000 XTC.
+  exactly 308,800,000 XTC;
+- seats on hold (ON_HOLD below): the share is computed like every other one, so no other State's allocation
+  changes, but no amount is published for the State: it stays in the Xitchain reserve.
 """
 import csv
 import gzip
@@ -34,9 +36,15 @@ JSON_PATH = HERE / "sovereign-allocation-index-2026.json"
 POOL = 308_800_000
 EQUAL = 1_200_000
 STATES = 193
+# Governments under international financial sanctions: the seat is on hold. Checked again before any seat opens.
+ON_HOLD = ("BLR", "IRN", "PRK", "RUS")
+ON_HOLD_RULE = ("A seat is on hold while the government of the State is under international financial sanctions: it "
+                "cannot be claimed, no XTC is set aside for that State, and its share stays in the Xitchain reserve. "
+                "Every State is checked again before its seat opens.")
 ATOMIC = 10**18
 FIELDS = ["position", "name", "m49", "iso2", "iso3", "population_2026", "equal_xtc", "population_share_xtc",
-          "allocation_xtc", "allocation_atomic"]
+          "allocation_xtc", "allocation_atomic", "seat_status"]
+AMOUNTS = ("equal_xtc", "population_share_xtc", "allocation_xtc", "allocation_atomic")
 
 
 def read_rows():
@@ -78,15 +86,25 @@ def build(states):
         rows.append({"position": str(i), "name": s["name"], "m49": s["m49"], "iso2": s["iso2"], "iso3": s["iso3"],
                      "population_2026": str(s["population"]), "equal_xtc": str(EQUAL),
                      "population_share_xtc": str(share[s["iso3"]]), "allocation_xtc": str(allocation),
-                     "allocation_atomic": str(allocation * ATOMIC)})
+                     "allocation_atomic": str(allocation * ATOMIC), "seat_status": "planned"})
     assert sum(int(r["allocation_xtc"]) for r in rows) == POOL
     ordered = sorted(rows, key=lambda r: (int(r["allocation_xtc"]), r["iso3"]))
     example = lambda r: {"name": r["name"], "iso3": r["iso3"], "population_2026": int(r["population_2026"]),
                          "allocation_xtc": int(r["allocation_xtc"])}
+    held = [r for r in rows if r["iso3"] in ON_HOLD]
+    assert sorted(r["iso3"] for r in held) == sorted(ON_HOLD)
+    planned_xtc = POOL - sum(int(r["allocation_xtc"]) for r in held)
+    for r in held:
+        r.update({k: "" for k in AMOUNTS}, seat_status="on_hold")
+    assert sum(int(r["allocation_xtc"]) for r in rows if r["seat_status"] == "planned") == planned_xtc
     metadata = {
         "status": "planned_for_mainnet_not_implemented_on_chain",
         "selection_basis": "united_nations_member_states",
         "position_count": STATES,
+        "seats_planned": STATES - len(held),
+        "seats_on_hold": len(held),
+        "on_hold_iso3": sorted(ON_HOLD),
+        "on_hold_rule": ON_HOLD_RULE,
         "reference_year": 2026,
         "population_source": "UN World Population Prospects 2024, medium variant",
         "population_date": "2026-07-01",
@@ -94,6 +112,7 @@ def build(states):
         "population_transformation": "square_root",
         "pool_xtc": str(POOL),
         "pool_atomic": str(POOL * ATOMIC),
+        "planned_seats_xtc": str(planned_xtc),
         "equal_share_per_state_xtc": str(EQUAL),
         "equal_pool_xtc": str(EQUAL * STATES),
         "population_pool_xtc": str(POOL - EQUAL * STATES),
@@ -144,7 +163,8 @@ def main(argv):
         CSV_PATH.write_text(csv_text, encoding="utf-8")
         JSON_PATH.write_text(json_text, encoding="utf-8")
     ex = metadata["examples"]
-    print(f"positions={STATES} total_xtc={sum(int(r['allocation_xtc']) for r in rows)} "
+    print(f"positions={STATES} planned={metadata['seats_planned']} on_hold={metadata['seats_on_hold']} "
+          f"pool_xtc={metadata['pool_xtc']} planned_seats_xtc={metadata['planned_seats_xtc']} "
           f"equal_pool_xtc={metadata['equal_pool_xtc']} population_pool_xtc={metadata['population_pool_xtc']}")
     for key in ("smallest", "median", "largest"):
         e = ex[key]
