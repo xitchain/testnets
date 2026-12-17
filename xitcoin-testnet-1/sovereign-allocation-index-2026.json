@@ -2,6 +2,15 @@
   "status": "planned_for_mainnet_not_implemented_on_chain",
   "selection_basis": "united_nations_member_states",
   "position_count": 193,
+  "seats_planned": 189,
+  "seats_on_hold": 4,
+  "on_hold_iso3": [
+    "BLR",
+    "IRN",
+    "PRK",
+    "RUS"
+  ],
+  "on_hold_rule": "A seat is on hold while the government of the State is under international financial sanctions: it cannot be claimed, no XTC is set aside for that State, and its share stays in the Xitchain reserve. Every State is checked again before its seat opens.",
   "reference_year": 2026,
   "population_source": "UN World Population Prospects 2024, medium variant",
   "population_date": "2026-07-01",
@@ -9,6 +18,7 @@
   "population_transformation": "square_root",
   "pool_xtc": "308800000",
   "pool_atomic": "308800000000000000000000000",
+  "planned_seats_xtc": "301238682",
   "equal_share_per_state_xtc": "1200000",
   "equal_pool_xtc": "231600000",
   "population_pool_xtc": "77200000",
